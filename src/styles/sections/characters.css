@@ -1,0 +1,66 @@
+/* Sección 4: galería de personajes */
+
+.characters__intro { text-align: center; color: var(--color-text-muted); max-width: 32rem; margin-inline: auto; }
+
+.characters__group { margin-top: var(--space-8); }
+.characters__group-title {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  justify-content: center;
+  font-size: var(--text-xl);
+  font-style: italic;
+  margin-bottom: var(--space-5);
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-4);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+@media (min-width: 48rem) { .gallery { grid-template-columns: repeat(3, 1fr); gap: var(--space-5); } }
+@media (min-width: 64rem) { .gallery { grid-template-columns: repeat(4, 1fr); } }
+
+.card {
+  display: grid;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: var(--border-hair);
+  border-radius: var(--radius-sm);
+  background: var(--navy-900);
+  text-align: center;
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+  transition: transform var(--duration) var(--ease-out), box-shadow var(--duration) var(--ease-out);
+}
+.card:hover { transform: translateY(-4px); box-shadow: var(--shadow-glow); }
+
+.card__portrait {
+  position: relative;
+  aspect-ratio: 3 / 4;
+  margin: var(--space-2);
+  overflow: hidden;
+  border: var(--border-hair);
+  background: radial-gradient(circle at 50% 35%, var(--navy-600), var(--navy-900));
+}
+.card__portrait img { width: 100%; height: 100%; object-fit: cover; filter: sepia(0.25) contrast(1.05); }
+
+.monogram {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 12vw, 4rem);
+  font-style: italic;
+  color: var(--gold-400);
+}
+
+.card__body { display: grid; gap: var(--space-1); padding: var(--space-2) var(--space-3) var(--space-4); }
+.card__name { font-size: var(--text-lg); color: var(--cream-50); }
+.card__role { font-size: var(--text-xs); letter-spacing: 0.14em; text-transform: uppercase; color: var(--color-accent); }

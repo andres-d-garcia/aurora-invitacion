@@ -1,0 +1,311 @@
+{
+  "_ayuda": "Los apartados confidenciales están cifrados con AES-256-GCM (PBKDF2-SHA256) usando la clave de cada personaje. Para editar secretos o claves, actualiza src/data/personajes.local.json (ignorado por Git) y ejecuta `npm run encrypt`.",
+  "personajes": [
+    {
+      "id": "andres-valmont",
+      "nombre": "Andrés Valmont",
+      "grupo": "huesped",
+      "rol": "El novio de la cumpleañera",
+      "camarote": "Suite Ónix",
+      "foto": "personajes/andres-valmont.webp",
+      "lema": "La noche es joven y yo soy el dueño de la noche.",
+      "publico": "Novio de Ana y dueño de una cadena de nightclubs de moda. Siempre de negro, siempre rodeado de gente, siempre con el celular sonando.",
+      "privadoCifrado": {
+        "v": 1,
+        "iter": 250000,
+        "salt": "CNZ+41PQ3P4v1vWCDlssjg==",
+        "iv": "kdqVCC4CanTt5syY",
+        "ct": "DcqJIkqG5H5tIFBtUq3IsG/SxTP23NND/SuPTRtfUwLt+arRiCo1RIaDeIbEyOIwpqGLXliGKMaEdx+AZcI0oaFRy+NUHqaEhK5+2O9a2IoPeLfyHnwJIjzCK84R0z1mNAXEz/3nxu8vn0+MnDy5tnfYEHgwxtBSRZishrn79D5hBNHFwkpp/rdIK5ZBPtK44u6OnvJxhq7hifYhlyc9Fkf2ktovRf4YlYKZT2nNbE2SFLMtU2vUKAml7JZwmGpARFgqw6nkJYcJadgqHHG1xqkOFLiMFtCLHmxdiQs7D+5MHvZJupGyXxXt2maN6R2mKQheBa2B8CSBtNUNp6FZ5p0Toofhbq/q3XI1pjzLihjbLXiuTDtW8oTrr4OmtLb9mZlDtplCfzaFBL5Bedd4gdaHbN+7tPbsy9viW+mE7Z/dbJQvzEo1cyVxUq9NfOfcaBxbRSx0UwEDOAzZ/cbyMejdJAxZ+xgFc6ML2m5tuqlKZ1yayKWVa35Yo6gvSz4r/UrGvA=="
+      }
+    },
+    {
+      "id": "valeria-rose",
+      "nombre": "Valeria Rosé",
+      "grupo": "huesped",
+      "rol": "La invitada misteriosa",
+      "camarote": "Camarote Perla",
+      "foto": "personajes/valeria-rose.webp",
+      "lema": "No todo el que llega tarde llega por casualidad.",
+      "publico": "Dice ser una vieja amiga de Ana, aunque nadie recuerda haberla visto antes. Elegante, discreta y difícil de leer.",
+      "privadoCifrado": {
+        "v": 1,
+        "iter": 250000,
+        "salt": "yJQzgHQ4x1XmoxK7kbKnVg==",
+        "iv": "R0av3SmoIsTtcIUr",
+        "ct": "rFCdGDDEWs2bwd096ZLC4srR/H+2Z85RfZqRgks5BniUp0xwcWKnxsfzAtQdgJ1WbkuGquZXad5kz2+v4vNOs57braC7j4Wy4XGv9ntCKh2qw5Mepy7rkzxRTP5ey4/INPNzrXzcH7xHSrE/TBLjR3COhUlHg7xjpaol2CJC91Lw200JA/eLurWxOfNcY8AUlWrCnWPAyfw6Jsms9mCFG51PPlHz1DOUhntS8KrTqm9puJiNKpNtciyzklG6g4Ac10Sf1a+7mZLVAXl39O07aArexdtQlSXeddavUPvrH2wLdpRdILSALQTTjOefxj9vKBnxwcBgsLDLaqzWlH00DiJhjp1uMx3QWkywTzeWEc2y3GhDH25khSVGSKsitMQtpD9oYpTWhqVbX06mbwLO3hP2imK4CGx7IY7gXnv+xLTD6gdHtrhrFK1oSLOjBcZvHiRNk3odrDl8uKi5c2fqhQqldzbik+S+p/wHNVbhBDW/RF9Cp40H9v5kVhWNtwce5skTAsfTjZMf3CX1gdSTyZtI"
+      }
+    },
+    {
+      "id": "pau-noir",
+      "nombre": "Pau Noir",
+      "grupo": "huesped",
+      "rol": "La reina del terror",
+      "camarote": "Camarote Medianoche",
+      "foto": "personajes/pau-noir.webp",
+      "lema": "En mis películas, el asesino siempre es el que menos imaginas.",
+      "publico": "Actriz de películas de terror de culto y fanática del true crime. Está preparando su próxima película y no para de observar a todo el mundo.",
+      "privadoCifrado": {
+        "v": 1,
+        "iter": 250000,
+        "salt": "3uhgN5j2Xiud4OGSInPYTA==",
+        "iv": "JHabtSmlPMQJfT+n",
+        "ct": "UqyWnGKSLdxvEEHM7k4E+A3SpZcBr/d/CgHXclAxzSuMOMNe19gGmlGQSpEtv774g/5UXZniQB5eNP0t7QqRZUjmGvGeO8VPNkclwsDiVad90MKy1MOppgwofb5P84rQNZEVfuXH5ljsGaUdg/cyRKC9j+FDz+GStk3+58FFClKpR2OvBrV1EmoDOkMtyN9qMeWzDt0FIu5f4F1YlAilqyhYXJeoDF8HtFyZw2z9ez433iuYIUzlDyem/knRdnmLzO/EFtpFHFwRtVDqbByJdJw0InB6A/rJvmdOuh9Gf1wF7BmvDPegfNcRyUTbsMMMc0Pn5qpJTCdan9Ig48hMzP63PnF3ROukyo1mBphcp/YPujWy2YcIVYHOSlINqpidrFydEezo5z81fx/MGyxXvh21Aks7g0qQr75+Fw=="
+      }
+    },
+    {
+      "id": "eduardo-ferrer",
+      "nombre": "Eduardo Ferrer",
+      "grupo": "huesped",
+      "rol": "El millonario cripto",
+      "camarote": "Suite Dorada",
+      "foto": "personajes/eduardo-ferrer.webp",
+      "lema": "El dinero no duerme, y yo tampoco.",
+      "publico": "Hizo su fortuna con criptomonedas e invierte en los clubs de Andrés. El más simpático del yate, siempre con una copa en la mano.",
+      "privadoCifrado": {
+        "v": 1,
+        "iter": 250000,
+        "salt": "LWvZsX55HGJZkBMrIEz04Q==",
+        "iv": "X+SYdkCxcf0fO5rx",
+        "ct": "KVWKT3gTbhuZj4F0KKy54Lnv5btojps3B46uw2Epr4SbD/+nJmj6CIPbMR5wUk7DsWgIS7A65q9d9cyLUTqmNM6cUfDuN0SFSJ2c5No+PWswG+m2S/bTtVAAOBqgf9GaON6jf7yuTDxjCkrJnN8Y/hek+eNop7XT2MWA6NjL5n19WAjkbWaDUmA6zzGOMp7EsM71Rn47UJ1yk3P7jtqHBO2a0DaslJokF/OspheyP4SFbdOVU+WYPNo8EwxKAzq/otMER89uOivQO2t4NiCI53rtIvzvkoeZFwOpzx0Hsu6Xa+VnSX+nhxlTit0w1qMMAbvxTDNoy/81G+rP40nj/zSL3GkNbTaEagHoOWymimh89NekpO3CofIyF66bU1MzJLmERgY2WPTst3NWBg=="
+      }
+    },
+    {
+      "id": "paul-duval",
+      "nombre": "Paul Duval",
+      "grupo": "huesped",
+      "rol": "La estrella que vuelve",
+      "camarote": "Camarote Horizonte",
+      "foto": "personajes/paul-duval.webp",
+      "lema": "Todo el mundo merece una segunda temporada.",
+      "publico": "Ex estrella de un reality de yates que desapareció de la televisión hace tres años. Está de vuelta y quiere que todos lo sepan.",
+      "privadoCifrado": {
+        "v": 1,
+        "iter": 250000,
+        "salt": "anld685d6riNetsbj3lH5Q==",
+        "iv": "NreuSZh4MJoG/Bt2",
+        "ct": "JR/gy233xXJCfuXExL+YZpvfFArt6A4Dl+BUoOju/pi26BaXB+dnNy1Xu5xNHPBsuY+ZcPrYvjbDzLdqDgkPhM/MiHLHxoz4hVCfY/AqJEOBgbuBdL7Bfs+ofDXqrT3vnmBXzhK/4/YIkdhwiSCVbdxParQmgmHLbbcfAbGEMoY9RZIaTpaAqlC+gLS82x1AmZs3UoVdrKi37jU7z3QL2+0TYlLgRui9RzFzKf2Lrp4ZmwIdCfTurUW4vVhgcpqojTxd7OZEvSl1dXO08NIQayXRktfxglXa8OUcCSEbbkIE8vjd8AYO7s0dxkKaDSRY2f8xp8liEvL6uulxe7CN99Ub8UTlmwV2Xu2RrP73LYsAmUI0FoaXOsxOtLvSRgJtA9F2z7W2YInSDEHoAuPgV2eO2lg7/AtLtPzqjx6U8hv65ktl2t1qEM1biGgCX7BXshkZkU73xELlx1IBFJH32bhDTuLIpqIhq4+1ZCOESArWa3MTkiEM/FEz2I/EHTAVWLc="
+      }
+    },
+    {
+      "id": "victoria-lancaster",
+      "nombre": "Victoria Lancaster",
+      "grupo": "huesped",
+      "rol": "La influencer",
+      "camarote": "Camarote Coral",
+      "foto": "personajes/victoria-lancaster.webp",
+      "lema": "Si no está en mis historias, no pasó.",
+      "publico": "Influencer de lujo con miles de seguidores. Viaja por el mundo, lo documenta todo y se sabe todos los chismes. Llega con su novio, Juan.",
+      "privadoCifrado": {
+        "v": 1,
+        "iter": 250000,
+        "salt": "2mao3UILjoxd302InGOPsw==",
+        "iv": "1k2rrH0L8C0AbSJf",
+        "ct": "gc05W+U1LLP84EiGBmK4ypLfvrKjGu3jZks6KxyUDEY1HF4ZZ0LL9bTInahaSpugyP0qKDUsCBL1uGZmY5XhEO2dw8xAvU11E51GS2zLaSGEA2nvrBghX5RJLbjIQdux6zCTaRBiQQdZqCqx/tiRN2SCmqwXle0joRXFfKFWZfvglDLimFAHSLj0+Mj4wtK44EHt0HBUJJerMCILoW1MPJRMoVnH7PmGS4Njm60qqBExfqyxDYqVBWgcq1pm87ZNe+jP71RAZ1UdYUdVSsJjMQk/j+vRWQWnZiS/HhWKtYPCYvZR1RY5smvvRQnZ09N9AccTemvlr3FqpifuFll/zKRanMaGNrkJZDVy4P0gvSyO9jTp2ejtCQ3cnLU6ig3D09K/X1SyZb7WqFY8WBM7dydUeccW3hw8cDI/qu2lx+Lj20DaePvbwwuqyltlC6A9nAdltCHPMOv3cLO7IkygrLZuGcKeIiCtIviINlOnFSgY05etRyP0zcqDkSMhhj8m/HDhIQ=="
+      }
+    },
+    {
+      "id": "juan-arismendi",
+      "nombre": "Juan Arismendi",
+      "grupo": "huesped",
+      "rol": "El hombre de los números",
+      "camarote": "Camarote Coral",
+      "foto": "personajes/juan-arismendi.webp",
+      "lema": "Todo tiene un precio. Todo.",
+      "publico": "Asesor financiero de la familia Moretti y novio de Victoria. Serio, puntual y siempre pendiente del reloj.",
+      "privadoCifrado": {
+        "v": 1,
+        "iter": 250000,
+        "salt": "DGG+IGw3uBM6ZXnFWF6k/Q==",
+        "iv": "hKZFVdwi7b3McUOV",
+        "ct": "awgfQJxpZ8XV64UNsPNAXZMtbnbT+Y+BpXyt0AnGRwk+G3Tte6RAKCuEwF4o4QykiNcs2802W5CTJcbiQ27+fThbRKy99hLeEOByPPWrnGUWO78JctHO72NfMrMmdI8DVgCj6cpEzP1aK3GUju+QiehqRip72v/y2ftAo1CF+HR0DNEoS3/E6QH1f2VBU/CmOrpMr76MIng+hTnvyQDS1X3smO8xtplaez7HeydfEbxgg+20KZwLXTpkHopgYPu7SXWn3j0YaK7UGgsHSFWA6dkTJw1djZmFhyBkvDLVC3g2qQmZGeo9sEQRxJx4ciFLEQT55h8Gv6CN18/y6taAmyi/u5396Tvkpb4ZiNE9Ff5AGRyisObgnUndR99HVZKPb/wG3vwkYY8DoaqMLa0z27MNZEXthCdkj/5KYVquvR9zGqTlKsbbcmaQ9+jwUpY22TqraqfAW5dpGxMQNP/+mA=="
+      }
+    },
+    {
+      "id": "aryanna-lefebvre",
+      "nombre": "Aryanna Lefebvre",
+      "grupo": "huesped",
+      "rol": "La mejor amiga",
+      "camarote": "Camarote Esmeralda",
+      "foto": "personajes/aryanna-lefebvre.webp",
+      "lema": "Los amigos de verdad se cuentan con una mano. Y yo soy el pulgar.",
+      "publico": "La mejor amiga de Ana, socialité y dueña de una boutique exclusiva. Impecable, tranquila y un poco altiva.",
+      "privadoCifrado": {
+        "v": 1,
+        "iter": 250000,
+        "salt": "zE8YgPQo3PaGhHIziK/mqQ==",
+        "iv": "5wSjBDMECWBIsWLc",
+        "ct": "jnRxaOBv/IprqTzlChPZORIsFjWq7Lh9/uIuA2yhOSflBdYkb+/kyJ77Gg3blvaCNuAFBN910gUE3TVn4Sua6o8J2tzdqW2am6Tegs2K2te6qiNwxW9etfsBEKyNMsBQYAkO+ZTwFRqrzRGW8UJ5E/IuDh5PQzlXxUxgei28v+gosUdRP0xIFI9YDdQCEn5cTYr+7LWLi1awrswVS00FuUmRcg1UWUC2g1R+7k9vtJvsR3wi8Qbg+3g7+MioDcETxou3D+dy8S+jyfPxu4e3EW6J+gLlPa2m7qmK5uvhOWnM1cXkKEKUxOV9KMwpsQ5Iy4xQJMzp0jXnve3WCZDDopOLhLmLMJgAWIpJPRcr6V2VSI1h2hbsG/KlEymXym4bHT8ifv/DNiBA0jLHHP1cp89vcsymKvADr1cSibOC0MPOoHDe"
+      }
+    },
+    {
+      "id": "daniel-rivers",
+      "nombre": "Daniel Rivers",
+      "grupo": "huesped",
+      "rol": "El magnate texano",
+      "camarote": "Camarote Ámbar",
+      "foto": "personajes/daniel-rivers.webp",
+      "lema": "En Texas todo es más grande. Hasta las mentiras, dicen.",
+      "publico": "Magnate petrolero de Texas, excéntrico y encantador, con su sombrero de vaquero. Ana lo invitó y nadie sabe muy bien de dónde lo conoce.",
+      "privadoCifrado": {
+        "v": 1,
+        "iter": 250000,
+        "salt": "4NZvjf2TjhHxpFGJOtTM1Q==",
+        "iv": "unkJVFhgTPSSGum7",
+        "ct": "ifnw7aXpCNruZnWzl7x8WLYvCNEX9yeY5DKJZh3oZD1e0ouWJuFX3sWdCKIuULYKcacliKoKZzD8f/xgaXjd+mApZGVJ5o1fljfkOBsKbz0LPvdR2B+duGimFp9izD6A5405mJD0wDeqMXgeqvvUQsEl4mR3OWSi4At2KujERmcAvf/XO4lQBIxsd3pn3v4gavUAZIk9M8COXXQFrGyFNngCkj53O8pydZF2IKMfU0jgdAUnUlEndDjsuSs6I1YHDbEPUUBUfHYab7Y17rg11wQ/7TruyA8b/a7sM0kaGm7miU6gzYkOzfY09JVnMfDlTVpMwTxZr/bT/YzaF4OuW5yDd5ORmd0hFv0oZKPRIfUhPY0OKCGaUSAOQcwCsZ/hVIKjjA7xIm7B24RNicyLAyoe8A=="
+      }
+    },
+    {
+      "id": "samantha-lowell",
+      "nombre": "Samantha Lowell",
+      "grupo": "huesped",
+      "rol": "La actriz en ascenso",
+      "camarote": "Camarote Marea",
+      "foto": "personajes/samantha-lowell.webp",
+      "lema": "Las mejores escenas pasan cuando se apagan las cámaras.",
+      "publico": "Actriz joven que empieza a sonar en Hollywood. Llegó como acompañante de Paul y nadie sabe qué son exactamente.",
+      "privadoCifrado": {
+        "v": 1,
+        "iter": 250000,
+        "salt": "lAFZJmeo+O/QyKV5R0frpQ==",
+        "iv": "aui91OJW5A1SRuk3",
+        "ct": "va9NUc+pmAs/k00LIMviXTBJ3FCwaukJZQkEIFTEBbBG6uBjh79xbHbdgB/vkrJJxmtztoUqIfrRtdERXgx8AXrQaeWKPVk7S5LO9hNo1WSPzzoaNMQRABuVk61hE8l6TZhAlC+VV5XdnRCr4UBAJes8Qn2NOxUo7Pq8xbbMdP3SPjqAZGfbrq3IPx8ncr/pp8NA8z1FJPCDaupEh5Y3HjniQ4cMhk91QVNSGVZrMvUltohLAArB+2tjUlvNMTRrzAE5sTtpVF25nViQUtmlbmrZOc/pNFrtKnFtu1AMZkWNK6glTlCETkmAQBnlyMHmR41Yfo3XFvmo6wcN/opW+UIhGfOuGN9DOlFzTHvVJ2wE2ek3zX/8gm0ZwY+edyzoAjHJsQuG9a78ViqOHPME60t1OzzxxdqHPw=="
+      }
+    },
+    {
+      "id": "angelica-duarte",
+      "nombre": "Angélica Duarte",
+      "grupo": "staff",
+      "rol": "La jefa de interiores",
+      "camarote": "Cabina de tripulación 1",
+      "foto": "personajes/angelica-duarte.webp",
+      "lema": "En este yate no se mueve una copa sin que yo lo sepa.",
+      "publico": "Creció a bordo del Aurora y conoce cada rincón del yate. Organizada, impecable y siempre un paso adelante.",
+      "privadoCifrado": {
+        "v": 1,
+        "iter": 250000,
+        "salt": "fMfFvLBZi16pMWAP5pUvNw==",
+        "iv": "q0/2X2Sp3dozNwuN",
+        "ct": "j763XaqJlEThYf5Ezngeg1cKu0lBgiY6t7g5vlo49UxBk16VQJjOM52hYh0YYFKnyofDsGKO0ete2TT25J8K0pe5NzruRIaZ8dF5+/+bOlhpeWWuGAkJMs6HsBUaRz8QREyvHyQsAHr+Lu21fjsN3COHtcJc4TdtU3VzaQ2EbUHqQYpGoTqquNHk8qcdowPDgIMVTZB8+Ub9FU/INR57oTTZ1eb8o63W2hwEj9uSsp4foy59laZbkWNX99CY+pdER508Kf/RNoUwVzwt4KpPOfJcdtO8fll2JlhpVI/Xr2QcGEm0ni22+xUBpG6FgrhnZZCnaBNhsON85JKLeTE4s+bTFg8eDLN8jIWPzdQ9qXfCYf6swfpjvE4wyzD4ofICJRk8KP9pt17so6/VDjgjxZ5EnS7TY3NNYUgqK/oqxEmeFcrwMc8QLQZ0fOzyi4t/lf/t7ypeY93OQXg2oxA4WugcpEv3VogaskhhB5yaBYSY7icvqFnc3FEzgllu7zwUPWnnP5/CZ9+X39AtV4Jaxiem8AWPS1ubPEkqcuOls/UWAf3mixATO6MKVxuDP5BCdsNJBxHLGhbszCYOwBsCxjtp8L0GNnoFw73Qn3EP5Ojc0/M8X/7La4YFZXJAJHRDmI3nfEn0TiVDR23ZmYs6SDM/1QSBA1a98kHZO64Ak5xxcGWuF//OaTpm"
+      }
+    },
+    {
+      "id": "marcelo-salazar",
+      "nombre": "Marcelo Salazar",
+      "grupo": "staff",
+      "rol": "El contramaestre",
+      "camarote": "Cabina de tripulación 2",
+      "foto": "personajes/marcelo-salazar.webp",
+      "lema": "Una sonrisa abre más puertas que una llave.",
+      "publico": "El encargado de la cubierta y el favorito de los huéspedes. Encantador y servicial, y sus propinas lo demuestran.",
+      "privadoCifrado": {
+        "v": 1,
+        "iter": 250000,
+        "salt": "O+4Ko/swaZnKJfYyCkA25w==",
+        "iv": "N0brAGu+0IDmEgcD",
+        "ct": "Bm+E7xVR5AkPT25PaRAkFdRfJNYM1Sp79bZldHxXutBPePkX9gdPBwJyysfXsdH1hbvh6yrcLOSVh16P+xRVfNepuZYk5VVDw+krGDaoPdDZPeoaPhtgn6cmG/cLJ4r/7ENzuw9KjxwG6arD+U+qn/RuL1Eqkqsct0i8Cwi8Js8Dhz5LTVSj9oz++j6BW1F/FtDdv/kRXu7XTKHvx65faTouMGPBXmRNu6upAlLd7XhqgNPcVyFFSpkRI0O+iYfiRNyX7uez5DZ//4psaZwIncz+xb77hJap55GnqbVuebQ/MVY+sZOsuHWVOtrs6J7RrYgnV0/dkaNirx1QgfnKSfOhcB14RNZfZwWJDVPNPyv0VZd2W4ZYwOIOhbq/ADz1xBKN/CAYMeZfun4XQthJDv3WW83U5KUeJXZ1glLpGV6aBSp3LF8XQg=="
+      }
+    },
+    {
+      "id": "ivanna-brito",
+      "nombre": "Ivanna Brito",
+      "grupo": "staff",
+      "rol": "La stewardess",
+      "camarote": "Cabina de tripulación 3",
+      "foto": "personajes/ivanna-brito.webp",
+      "lema": "Yo no escucho detrás de las puertas. Las puertas me hablan.",
+      "publico": "Sirve las copas, arregla los camarotes y se entera de todo antes que nadie. La reina del chisme bajo cubierta.",
+      "privadoCifrado": {
+        "v": 1,
+        "iter": 250000,
+        "salt": "YEvI2qcH5T0yjzcJ8Xo1pg==",
+        "iv": "UKWC3tZzxnCKPwk5",
+        "ct": "2EoJs782s6KJKU3McKQLkL/GmKKEKPQ5YL6CBAAswNjZyGWNScOUaLLo16no4JyvutNTfKV3CarCJ5lOtHK5DzoJ9mQpHdjnufe5InmJnqWM40+ZSbkGaGmJuYAM+x2++suKBU24eNSS4H9BMXEJ7AknG4BPimqMHuM0uinZx99UaiPwGHyii/ZtZiZ9y5BI2ivyFKVUN8gDsKzoScInVhV3Z7/Ry9ON6CfI5FyIsa3YBAvVM3npntNBJV+JQcQ4L8GOZDizpmtZBMbUufTojnFasMvwP5emwweMMISy3R7g6CZF2xyVAAhf8CvvoDZBp1xsn1Cv2oETgIZkvW8BtQhs8dbDtYWBnMHxiIl1IsjEy9DJly77vcl6t8h+9SDwJCeHMrB+R8/yx6vWKO9aDfGKrlKOjBzTNaTVcH4CFaILpv3Bni6yoLieMnn7yKJQLbvwNdHTte3pZ87v2mALBXkvdsDHJ/GbfkUovgamv7cg"
+      }
+    },
+    {
+      "id": "villa-castillo",
+      "nombre": "Villa Castillo",
+      "grupo": "staff",
+      "rol": "El bartender",
+      "camarote": "Cabina de tripulación 4",
+      "foto": "personajes/villa-castillo.webp",
+      "lema": "Dime qué bebes y te diré qué escondes.",
+      "publico": "Prepara los mejores cócteles del Caribe y cuenta los mejores chistes. Amigo de Andrés y el alma de la barra.",
+      "privadoCifrado": {
+        "v": 1,
+        "iter": 250000,
+        "salt": "t1PX6S+PCYwsJ54j6fEs+g==",
+        "iv": "FBdBvCDMjxLiJADK",
+        "ct": "aV9D9w9uodIe9bA2MgKOMAKW+Ub3DDjVWFStrNel3VNRFcPF8Nc2SOaIxnyKkm/XiKzj/TdsWUzWJdUD4qKYJJOthl4xYwvt2Ogb/w8NrT0l8LbElrTtE0h7coGBFOqfJmrx2rCy1yW0TAL1ZYIevA/SvR6ANDXpwoixpnyG4ElUtnu/q96W5NoHD5DwfkI3fgt04LQfQ8P93BiEgNcmTja3C4WJtPP/m5uMrBNolXhcV78tgftI0EAuAr6lcDU3FDrYcpIFDMTn0yzou5dlo8XAmw+1CqWtaLY7TbYxoOr0GtVvJC+7lKD2335g/5VKevv/BDGwA+WuzmB4lUZJpgQCfY+/MbYs/yEyT/4+W52OkXHGtQ=="
+      }
+    },
+    {
+      "id": "gabriela-prieto",
+      "nombre": "Gabriela Prieto",
+      "grupo": "staff",
+      "rol": "La terapeuta del spa",
+      "camarote": "Cabina del spa",
+      "foto": "personajes/gabriela-prieto.webp",
+      "lema": "Un buen masaje relaja el cuerpo y suelta la lengua.",
+      "publico": "Callada y serena, atiende a los huéspedes en el spa del yate. Escucha mucho y habla poco.",
+      "privadoCifrado": {
+        "v": 1,
+        "iter": 250000,
+        "salt": "StLvIlWCxXqy2NDe2PkpDA==",
+        "iv": "8vIxH5cxNoAl5wnX",
+        "ct": "nhx5CTcxlb1CWmBWe42NYVqjK4r5PTYa9RzRqNlW4jGq10cwS7UWt2vN+K+WBqZDJKJefzdSiYnCr1zRYiRUDrdw5XsAguLxTxsEwH9pEajyW650fQjZPr2tpZxJRGAnxp1bldq8CNeH+iTmrWMPQ9myblsNStwI1wAvOELMeniLrmWV0SkisPpUFVbmtClJTpZqSC4x/utXdTf9n5fR0Y4fSJqP6mum0WqzmrIzfp5eLe1FcXRJ1Yl94w27iv2X3nYp4O5WzwaK4ItqStjxuYrHhZwdgSwOjJLs2e6SDgP4QaBUefhORT0rZucoFY10340/Re/lMYeLXycg7kqD88/0XuLPC2bIhnf7bVnk7EeLBAgLaDYKyp+nq6g3YmY0XOdEPUW34c5e1MMj3RmjKG+zFySS9kZGViG1y5bORfLVNYQ190FB3r+4VaTODVADd8LzNHerI6O/9v0pAHU="
+      }
+    },
+    {
+      "id": "vanessa-quintero",
+      "nombre": "Vanessa Quintero",
+      "grupo": "staff",
+      "rol": "La asistente personal",
+      "camarote": "Cabina de staff 1",
+      "foto": "personajes/vanessa-quintero.webp",
+      "lema": "Si no está en la agenda, no existe.",
+      "publico": "La mano derecha de Ana: maneja su agenda, sus papeles y sus llamadas. Brillante, aunque un poco nerviosa.",
+      "privadoCifrado": {
+        "v": 1,
+        "iter": 250000,
+        "salt": "um4UHS3oFU9zYSO+rePdmg==",
+        "iv": "BxTPNJ255ITiIBIM",
+        "ct": "3FOKa4/fxwVa64ox4bLc1wJUSwZAAXZEuRHOSXxj1v8WohuzEU62DRrBtU25V0ZcTgvHg5htHqrOT/6XtTNDlTwpvqPV0B+OD9kU9HGA/BYWEMz85XKYZGksxvCqVf5jT4zE0MFeZj51FpNd/Bf9IFYH6lTkHOg06v0xuHfYw56Vk1G/CVWcKnpdHncbtOwGqOqmdkArm/WMXmyQ/ICqON2pjq4pNj6jOPNLvUWjYxddvBc93N6Itj+0C80+7RHDunu9+QkgIBGQfc7tQYCVhGjPwGj6BRojjRLhMPEysZ6T+I3h3rugCpg8DyrRAhMM4eGtVb2fnZfxFib+K3egiA6SwaGbAX2sTEbY+Mnj13ArUXub+4ZYXW+3k4MIy4aNmQfHQecqeZV/tcPy83IEEgJjkiT13vKrqkCGrvIj9yBbNhW4jqh3UdslTLDs4NTWLhWF5OV0s3MyiA5ZnaiNLOuzRt5H+IQRDFFRr6+S15FAnfT0krH9bxsY5KRv+W7UfNSRHvJ3zfmspgpthzH7EI/7qqE="
+      }
+    },
+    {
+      "id": "jonner-hale",
+      "nombre": "Jonner Hale",
+      "grupo": "staff",
+      "rol": "El fotógrafo",
+      "camarote": "Cabina de staff 2",
+      "foto": "personajes/jonner-hale.webp",
+      "lema": "La cámara nunca miente. La gente sí.",
+      "publico": "Contratado para fotografiar el cumpleaños. Amigo de Andrés y de Vanessa, siempre detrás del lente.",
+      "privadoCifrado": {
+        "v": 1,
+        "iter": 250000,
+        "salt": "/ywdf6E1UM9wG6ICQk6ZDQ==",
+        "iv": "ozlGhTGO2KjXW+Ef",
+        "ct": "NFexUgc1JfBGEJmaaGXBnfr4zn7CU9/+XOIdnQpDfA6VOJrnS+tqvcUOb+AMzuyfgKxw7OO9wgEgAhO481XK3hijuVQi2FqT3zWzE+80ntiiEbQ7GHfgTFtI9Gpc36yGrniq7OA5KKz88l9AH6vLH7l1s8/Qaore2Ly/TFSCLTasQyjA/AhFbtNHMJcS2Nj3PnNqIEV3+ocqwqybKtSQ2aBfvNH/AVn28kocFZj5d7+PL9uZ2isaPLJL3reqfDD+DJD9YucCCBqSSF+0chCiX0HiW6jWCgQeFS9mqi4i6XGBN8OMveu3R2QuQwhvJmctfjyEmt6IfrWXADGc9LVnxoYb5Q=="
+      }
+    },
+    {
+      "id": "yoi-navarro",
+      "nombre": "Yoi Navarro",
+      "grupo": "staff",
+      "rol": "La DJ",
+      "camarote": "Cabina de staff 3",
+      "foto": "personajes/yoi-navarro.webp",
+      "lema": "Si la música para, algo anda mal.",
+      "publico": "La DJ del cumpleaños y novia de Villa. Pone el ritmo de la noche desde su cabina en la cubierta.",
+      "privadoCifrado": {
+        "v": 1,
+        "iter": 250000,
+        "salt": "DImvyqKWBxYnRgLDYJYnQw==",
+        "iv": "5mcpZYSqWY/FoPVl",
+        "ct": "9oGB4MX7Uc9BpWgmSeYSqBZ/Brk6oe1Dh9fEh9VTCXyZ9fqESEa3mkKSc+7eoZ0zUHqMK3kPQiGElUcX03v+vtx8njgQNjwkeI9l3UBAHf8sE+BWyC3qQ+II5BXGkKmAOP2tNLWznrT7F51OQ1zseAZhxh+s2OuVfDb/OmS9eiwQi1+a5f6qqUwKaNDFO7p1Uuwp0UcXEcCgGvBnvB4tWNhNS+H9mjmR6lxCRMM16MhCcE68LLob6yjG5YAhJWGZ+ZBvLNcwpjGxHl1YhSCeT1kGbphsQ85eN6K92qqfMkxRK4rDWPPJSkbgzdxeh72iI/soYIS6ktnyyv16hJui/Hj/d5L5ycj/0wsnhPbuIZMp/w=="
+      }
+    }
+  ]
+}

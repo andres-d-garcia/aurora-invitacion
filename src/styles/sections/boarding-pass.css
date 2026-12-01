@@ -1,0 +1,162 @@
+/* Boarding pass del Aurora — Art Déco años 20.
+   Las medidas usan cqi (% del ancho del pass) para que todo escale junto
+   y se mantenga legible en cualquier pantalla. */
+
+.pass {
+  --ink: var(--navy-800);
+  --pass-gold: var(--gold-500);
+  display: grid;
+  grid-template-columns: 1fr 21%;
+  border-radius: 1.2cqi;
+  font-family: var(--font-display);
+  font-size: 3cqi;
+  line-height: 1.15;
+  color: var(--ink);
+  text-align: left;
+  box-shadow: 0 2px 0 rgba(255, 255, 255, 0.3) inset, 0 22px 44px -14px rgba(0, 0, 0, 0.7), 0 4px 10px rgba(0, 0, 0, 0.3);
+  /* muescas semicirculares en la línea de corte del talón */
+  -webkit-mask: radial-gradient(circle at 79% 0, transparent 1.6cqi, #000 calc(1.6cqi + 0.5px)) top / 100% 51% no-repeat,
+                radial-gradient(circle at 79% 100%, transparent 1.6cqi, #000 calc(1.6cqi + 0.5px)) bottom / 100% 50% no-repeat;
+          mask: radial-gradient(circle at 79% 0, transparent 1.6cqi, #000 calc(1.6cqi + 0.5px)) top / 100% 51% no-repeat,
+                radial-gradient(circle at 79% 100%, transparent 1.6cqi, #000 calc(1.6cqi + 0.5px)) bottom / 100% 50% no-repeat;
+}
+
+/* ---- Cuerpo principal (papel crema) ---------------------------------- */
+
+.pass__main {
+  position: relative;
+  display: grid;
+  gap: 1.6cqi;
+  padding: 2.2cqi 2.4cqi 2cqi;
+  background-color: var(--cream-100);
+  background-image:
+    var(--texture-paper),
+    radial-gradient(ellipse at 50% 45%, transparent 55%, color-mix(in srgb, var(--cream-300) 55%, transparent) 100%);
+  border-radius: 1.2cqi 0 0 1.2cqi;
+}
+/* filete dorado interior */
+.pass__main::before {
+  content: '';
+  position: absolute;
+  inset: 1cqi;
+  border: 1px solid color-mix(in srgb, var(--pass-gold) 70%, transparent);
+  pointer-events: none;
+}
+
+.pass__band {
+  display: grid;
+  justify-items: center;
+  gap: 0.4cqi;
+  padding: 1.6cqi 1cqi 1.4cqi;
+  background:
+    repeating-conic-gradient(from 0deg at 50% 120%, color-mix(in srgb, var(--gold-400) 14%, transparent) 0 3deg, transparent 3deg 9deg),
+    var(--navy-800);
+  color: var(--gold-300);
+  outline: 1px solid var(--gold-500);
+  outline-offset: -0.7cqi;
+}
+.pass__line {
+  font-size: 1.85cqi;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  opacity: 0.85;
+}
+.pass__brand {
+  font-size: 9cqi;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0.32em;
+  margin-right: -0.32em;   /* compensa el tracking final para centrar ópticamente */
+  color: var(--gold-200);
+}
+.pass__type {
+  display: flex;
+  align-items: center;
+  gap: 1.2cqi;
+  font-size: 2.3cqi;
+  font-weight: 600;
+  letter-spacing: 0.42em;
+  text-transform: uppercase;
+}
+.pass__star { width: 1.8cqi; height: 1.8cqi; color: var(--gold-400); }
+
+.pass__tagline {
+  margin: 0;
+  text-align: center;
+  font-size: 2.6cqi;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--wax-500);
+}
+.pass__tagline em { font-style: italic; text-transform: none; letter-spacing: 0.04em; font-size: 1.2em; color: var(--ink); }
+
+.pass__body {
+  display: grid;
+  grid-template-columns: 42% 1fr;
+  gap: 2cqi;
+  align-items: center;
+}
+.pass__art {
+  margin: 0;
+  padding: 0.8cqi;
+  border: 1px solid color-mix(in srgb, var(--pass-gold) 60%, transparent);
+  background: color-mix(in srgb, var(--cream-50) 60%, transparent);
+}
+.ship { width: 100%; height: auto; }
+
+.pass__fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.3cqi 2cqi;
+  margin: 0;
+}
+.pass__field dt {
+  font-size: 1.9cqi;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ink-500);
+}
+.pass__field dd {
+  margin: 0.2cqi 0 0;
+  font-size: 3.4cqi;
+  font-weight: 600;
+  color: var(--ink);
+}
+.pass__field--wide { grid-column: 1 / -1; }
+.pass__field--wide dd { font-style: italic; font-weight: 500; font-size: 3.9cqi; }
+.pass__field--accent dd { color: var(--wax-500); }
+
+.pass__foot {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 2cqi;
+  padding-top: 1.2cqi;
+  border-top: 1px solid color-mix(in srgb, var(--pass-gold) 60%, transparent);
+}
+.pass__route { font-size: 1.95cqi; letter-spacing: 0.06em; color: var(--ink-700); }
+.pass__route strong { font-size: 1.15em; letter-spacing: 0.14em; color: var(--ink); }
+.pass__barcode { flex: none; width: 26cqi; height: 4.5cqi; color: var(--ink); }
+.barcode { width: 100%; height: 100%; }
+
+/* ---- Talón (azul marino) ---------------------------------------------- */
+
+.pass__stub {
+  display: grid;
+  grid-template-rows: auto auto 1fr auto;
+  justify-items: center;
+  align-items: center;
+  gap: 1.2cqi;
+  padding: 2.6cqi 1.4cqi;
+  background:
+    linear-gradient(180deg, color-mix(in srgb, var(--gold-400) 10%, transparent), transparent 40%),
+    var(--navy-800);
+  color: var(--gold-300);
+  text-align: center;
+  border-left: 2px dashed color-mix(in srgb, var(--cream-100) 55%, transparent);
+  border-radius: 0 1.2cqi 1.2cqi 0;
+}
+.pass__stub-class { font-size: 1.7cqi; letter-spacing: 0.24em; text-transform: uppercase; line-height: 1.3; }
+.pass__stub-date  { font-size: 4.2cqi; font-weight: 600; line-height: 1; color: var(--gold-200); }
+.pass__stub-barcode { width: 6cqi; height: 100%; min-height: 12cqi; color: var(--gold-300); }
+.pass__stub-code  { font-size: 1.7cqi; letter-spacing: 0.2em; }

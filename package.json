@@ -1,0 +1,21 @@
+{
+  "name": "aurora-murder-mystery",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Invitación Murder Mystery a bordo del Aurora — cumpleaños de Ana, 13 de diciembre",
+  "scripts": {
+    "dev": "vite --host",
+    "encrypt": "node scripts/encrypt-secrets.mjs",
+    "verify:secrets": "node scripts/verify-no-plaintext.mjs",
+    "prebuild": "npm run verify:secrets",
+    "build": "vite build",
+    "preview": "vite preview --host"
+  },
+  "dependencies": {
+    "gsap": "^3.15.1"
+  },
+  "devDependencies": {
+    "vite": "^6.4.6"
+  }
+}

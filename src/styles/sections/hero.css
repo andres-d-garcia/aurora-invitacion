@@ -1,0 +1,222 @@
+/* Secciones 1 + 2: portada a pantalla completa + sobre animado.
+   Solo se animan transform y opacity (ver animations/envelope.js). */
+
+.svg-defs { position: absolute; width: 0; height: 0; overflow: hidden; }
+
+.hero {
+  --frame-inset: clamp(0.625rem, 2.5vw, 1.25rem);
+  /* Tamaños de la escena. El pass tiene su tamaño FINAL en CSS y se reduce
+     con scale() mientras está dentro del sobre: así termina nítido a scale(1). */
+  --env-w: min(80vw, 28rem, 60svh);
+  --pass-w: min(calc(100vw - 2 * var(--frame-inset) - 1.25rem), 38rem, 140svh);
+
+  position: relative;
+  height: 100vh;     /* respaldo */
+  height: 100svh;
+  min-height: 30rem;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 50% 42%, color-mix(in srgb, var(--navy-600) 70%, transparent) 0%, transparent 65%);
+}
+
+/* ---- Marco dorado fino con esquinas Art Déco ----------------------- */
+
+.hero__frame {
+  position: absolute;
+  inset: var(--frame-inset);
+  pointer-events: none;
+  border: var(--border-hair);
+  color: var(--gold-400);
+}
+.hero__frame::after {
+  content: '';
+  position: absolute;
+  inset: 4px;
+  border: 1px solid color-mix(in srgb, var(--gold-400) 22%, transparent);
+}
+.deco-corner { position: absolute; width: clamp(1.75rem, 7vw, 2.75rem); height: auto; }
+.deco-corner--tl { top: -1px; left: -1px; }
+.deco-corner--tr { top: -1px; right: -1px; rotate: 90deg; }
+.deco-corner--br { bottom: -1px; right: -1px; rotate: 180deg; }
+.deco-corner--bl { bottom: -1px; left: -1px; rotate: 270deg; }
+
+/* ---- Título e indicaciones --------------------------------------------- */
+
+.hero__heading {
+  position: absolute;
+  z-index: 2;
+  inset: calc(var(--frame-inset) + clamp(2rem, 8svh, 4.5rem)) var(--gutter) auto;
+  display: grid;
+  gap: var(--space-2);
+  text-align: center;
+}
+.hero__title {
+  font-size: var(--text-3xl);
+  font-style: italic;
+  font-weight: 400;
+  color: var(--cream-50);
+}
+
+.hero__hint {
+  position: absolute;
+  z-index: 2;
+  inset: auto var(--gutter) calc(var(--frame-inset) + clamp(1.25rem, 5svh, 3rem));
+  display: grid;
+  justify-items: center;
+  gap: var(--space-2);
+  margin: 0;
+  font-size: var(--text-sm);
+  letter-spacing: 0.12em;
+  color: var(--color-text-muted);
+  text-align: center;
+}
+.hero__hint--end { opacity: 0; visibility: hidden; }
+.hero__hint-arrow {
+  width: 1px;
+  height: 2.25rem;
+  background: linear-gradient(var(--gold-400), transparent);
+  transform-origin: top;
+  animation: hint-pulse 2s var(--ease-out) infinite;
+}
+@keyframes hint-pulse {
+  0%, 100% { transform: scaleY(0.4); opacity: 0.4; }
+  50%      { transform: scaleY(1);   opacity: 1; }
+}
+
+/* ---- Escena y sobre ------------------------------------------------------ */
+
+.hero__stage {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+}
+
+.envelope {
+  position: relative;
+  width: var(--env-w);
+  aspect-ratio: 1.45 / 1;
+  perspective: 1100px;
+  translate: 0 4svh;   /* un poco por debajo del centro óptico, deja aire al título */
+}
+
+.envelope__back,
+.envelope__front,
+.envelope__flap-face {
+  position: absolute;
+  inset: 0;
+}
+
+/* Fondo interior: forro azul con filetes dorados (se ve al abrir) */
+.envelope__back {
+  z-index: 1;
+  border-radius: var(--radius-md);
+  background:
+    repeating-linear-gradient(135deg, transparent 0 9px, color-mix(in srgb, var(--gold-400) 35%, transparent) 9px 10px),
+    repeating-linear-gradient(45deg, transparent 0 9px, color-mix(in srgb, var(--gold-400) 35%, transparent) 9px 10px),
+    var(--navy-700);
+  box-shadow: 0 26px 50px -18px rgba(0, 0, 0, 0.75), 0 6px 14px rgba(0, 0, 0, 0.35);
+}
+
+/* Bolsillo delantero en V, con sombreado en los pliegues */
+.envelope__front {
+  z-index: 3;
+  border-radius: var(--radius-md);
+  clip-path: polygon(0 0, 50% 54%, 100% 0, 100% 100%, 0 100%);
+  background:
+    linear-gradient(28deg, transparent 49.4%, color-mix(in srgb, var(--cream-300) 80%, transparent) 50%, transparent 56%),
+    linear-gradient(-28deg, transparent 49.4%, color-mix(in srgb, var(--cream-300) 80%, transparent) 50%, transparent 56%),
+    var(--texture-paper),
+    linear-gradient(175deg, var(--cream-100), var(--cream-200));
+}
+
+/* Solapa: dos caras para que al girar se vea el forro por dentro */
+.envelope__flap {
+  position: absolute;
+  z-index: 4;
+  inset: 0 0 auto;
+  height: 58%;
+  transform-origin: 50% 0;
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+.envelope__flap-face {
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
+  backface-visibility: hidden;
+}
+.envelope__flap-face--out {
+  background:
+    linear-gradient(180deg, transparent 70%, color-mix(in srgb, var(--cream-300) 70%, transparent)),
+    var(--texture-paper),
+    linear-gradient(180deg, var(--cream-50), var(--cream-200));
+}
+.envelope__flap-face--in {
+  transform: rotateX(180deg);
+  background:
+    repeating-linear-gradient(135deg, transparent 0 9px, color-mix(in srgb, var(--gold-400) 35%, transparent) 9px 10px),
+    var(--navy-600);
+}
+
+/* Sello: dos mitades del mismo SVG, recortadas por una grieta irregular */
+.wax-seal {
+  position: absolute;
+  z-index: 5;
+  left: 50%;
+  top: 58%;
+  width: clamp(4.25rem, 19vw, 5.75rem);
+  aspect-ratio: 1;
+  translate: -50% -50%;   /* JS lo sustituye por xPercent/yPercent de GSAP */
+  filter: drop-shadow(0 5px 6px rgba(0, 0, 0, 0.4));
+}
+.wax-seal__half { position: absolute; inset: 0; will-change: transform, opacity; }
+.wax-seal__half svg { width: 100%; height: 100%; }
+.wax-seal__half--l { clip-path: polygon(0 0, 53% 0, 47% 21%, 56% 40%, 45% 61%, 54% 79%, 48% 100%, 0 100%); }
+.wax-seal__half--r { clip-path: polygon(53% 0, 100% 0, 100% 100%, 48% 100%, 54% 79%, 45% 61%, 56% 40%, 47% 21%); }
+
+/* El pass: centrado en el sobre; GSAP controla y/scale, CSS el centrado. */
+.envelope__pass {
+  position: absolute;
+  z-index: 2;
+  left: 50%;
+  top: 50%;
+  width: var(--pass-w);
+  translate: -50% -50%;   /* JS lo sustituye por xPercent/yPercent de GSAP */
+  container-type: inline-size;
+  will-change: transform;
+}
+
+/* Con JS activo, GSAP se encarga del centrado */
+.js-motion .wax-seal,
+.js-motion .envelope__pass { translate: none; }
+
+/* Pantallas bajas (móvil en horizontal) */
+@media (max-height: 30rem) {
+  .hero__heading { inset-block-start: calc(var(--frame-inset) + 0.75rem); }
+  .hero__title { font-size: var(--text-xl); }
+  .hero__hint { display: none; }
+}
+
+/* ---- Sin animación (prefers-reduced-motion) ------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+  .hero__hint-arrow { animation: none; }
+}
+
+.no-motion .hero {
+  height: auto;
+  min-height: 100svh;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: var(--space-6);
+  padding: calc(var(--frame-inset) + var(--space-7)) var(--gutter);
+}
+.no-motion .hero__heading,
+.no-motion .hero__stage { position: static; }
+.no-motion .hero__hint,
+.no-motion .envelope__back,
+.no-motion .envelope__front,
+.no-motion .envelope__flap,
+.no-motion .wax-seal { display: none; }
+.no-motion .envelope { width: auto; aspect-ratio: auto; translate: none; }
+.no-motion .envelope__pass { position: static; translate: none; }

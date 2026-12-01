@@ -1,0 +1,106 @@
+/* ==========================================================================
+   VARIABLES DE DISEÑO — Aurora
+   Cambia aquí colores, tipografías y espaciados; todo el sitio los hereda.
+   ========================================================================== */
+
+:root {
+  /* ---- Colores base ---------------------------------------------------- */
+  --navy-950: #070d18;
+  --navy-900: #0b1424;
+  --navy-800: #0f1a2e;   /* azul marino principal */
+  --navy-700: #162540;
+  --navy-600: #213456;
+
+  --cream-50:  #fbf6ea;
+  --cream-100: #f4ead3;  /* papel claro */
+  --cream-200: #eadcbc;  /* papel envejecido */
+  --cream-300: #d9c69e;
+
+  --gold-200: #ecdcb0;
+  --gold-300: #dcc38a;
+  --gold-400: #c9a961;   /* dorado suave principal */
+  --gold-500: #b28f47;
+  --gold-600: #8f7136;
+
+  --wax-400: #a32a2a;
+  --wax-500: #8b1e1e;    /* rojo lacre */
+  --wax-700: #5c1010;
+
+  --ink-900: #241c14;    /* tinta sobre papel */
+  --ink-700: #4a3c2c;
+  --ink-500: #75634c;
+
+  /* ---- Roles semánticos (úsalos en los componentes) -------------------- */
+  --color-bg:          var(--navy-800);
+  --color-bg-deep:     var(--navy-950);
+  --color-surface:     var(--navy-700);
+  --color-text:        var(--cream-100);
+  --color-text-muted:  color-mix(in srgb, var(--cream-100) 68%, transparent);
+  --color-accent:      var(--gold-400);
+  --color-accent-soft: var(--gold-300);
+  --color-paper:       var(--cream-100);
+  --color-paper-edge:  var(--cream-300);
+  --color-paper-text:  var(--ink-900);
+  --color-paper-muted: var(--ink-500);
+  --color-seal:        var(--wax-500);
+  --color-danger:      var(--wax-400);
+
+  /* ---- Tipografía ------------------------------------------------------ */
+  --font-display: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
+  --font-body:    'EB Garamond', Georgia, 'Times New Roman', serif;
+
+  /* Escala fluida mobile-first: min (≈360px) → max (≈1200px) */
+  --text-xs:   clamp(0.75rem, 0.72rem + 0.15vw, 0.85rem);
+  --text-sm:   clamp(0.875rem, 0.84rem + 0.18vw, 0.95rem);
+  --text-base: clamp(1.0625rem, 1rem + 0.3vw, 1.2rem);
+  --text-lg:   clamp(1.25rem, 1.15rem + 0.5vw, 1.5rem);
+  --text-xl:   clamp(1.6rem, 1.4rem + 1vw, 2.2rem);
+  --text-2xl:  clamp(2.1rem, 1.7rem + 2vw, 3.4rem);
+  --text-3xl:  clamp(2.6rem, 2rem + 3.2vw, 4.8rem);
+
+  --leading-tight: 1.1;
+  --leading-body:  1.6;
+  --tracking-caps: 0.22em;
+
+  /* ---- Espaciado (escala de 4px) ---------------------------------------- */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --space-9: 6rem;
+
+  --gutter:        var(--space-4);                  /* margen lateral móvil */
+  --section-pad-y: clamp(4rem, 3rem + 6vw, 8rem);
+  --content-width: 40rem;
+  --wide-width:    68rem;
+
+  /* ---- Bordes, sombras, radios ------------------------------------------ */
+  --border-hair: 1px solid color-mix(in srgb, var(--gold-400) 55%, transparent);
+  --border-gold: 1px solid var(--gold-400);
+  --radius-sm: 2px;
+  --radius-md: 6px;
+  --shadow-paper: 0 1px 0 rgba(255, 255, 255, 0.4) inset,
+                  0 18px 40px -12px rgba(0, 0, 0, 0.55),
+                  0 4px 10px rgba(0, 0, 0, 0.25);
+  --shadow-glow: 0 0 40px color-mix(in srgb, var(--gold-400) 25%, transparent);
+
+  /* ---- Movimiento ------------------------------------------------------ */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration: 400ms;
+
+  /* ---- Texturas (SVG inline, sin peticiones extra) -------------------- */
+  --texture-paper: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.35 0 0 0 0 0.25 0 0 0 0 0.12 0 0 0 0.14 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  --texture-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.05 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E");
+
+  /* ---- Capas ----------------------------------------------------------- */
+  --z-base: 1;
+  --z-overlay: 100;
+}
+
+@media (min-width: 48rem) {
+  :root { --gutter: var(--space-6); }
+}

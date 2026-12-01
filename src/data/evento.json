@@ -1,0 +1,87 @@
+{
+  "_ayuda": "Textos generales de la invitación. Edita libremente los valores (lo que va a la derecha de los dos puntos). No cambies los nombres de las claves.",
+  "meta": {
+    "tituloPagina": "Murder Mystery · A bordo del Aurora",
+    "descripcion": "Estás invitado/a a una noche de misterio a bordo del Aurora. 13 de diciembre."
+  },
+  "portada": {
+    "antetitulo": "Murder Mystery",
+    "titulo": "A bordo del Aurora",
+    "inicialSello": "A",
+    "indicacion": "Desliza para abrir la carta",
+    "indicacionFinal": "Sigue bajando para leer tu invitación"
+  },
+  "boardingPass": {
+    "marca": "AURORA",
+    "tipo": "Boarding Pass",
+    "lema": "Murder Mystery",
+    "sublema": "A bordo del Aurora",
+    "naviera": "Aurora Cruise Line · Est. 1924",
+    "clase": "Primera clase",
+    "pasajero": "Invitado de honor",
+    "origen": {
+      "codigo": "PRT",
+      "nombre": "Puerto de partida"
+    },
+    "destino": {
+      "codigo": "???",
+      "nombre": "Destino desconocido"
+    },
+    "fecha": "13 DIC",
+    "embarque": "6:00 PM",
+    "cubierta": "Gran Salón",
+    "camarote": "Por asignar",
+    "codigo": "AUR-1312"
+  },
+  "invitacion": {
+    "anfitriona": "Ana",
+    "saludo": "Querido pasajero:",
+    "mensaje": "Tengo el honor de invitarte a celebrar mi cumpleaños a bordo del Aurora, el crucero más exclusivo que jamás haya surcado estas aguas. A la medianoche haré un brindis que le cambiará la vida a más de uno.",
+    "trama": [
+      "Es la noche de gala del Aurora. Champán, música y un océano en calma… hasta que, a medianoche, un grito atraviesa el Gran Salón.",
+      "Uno de los pasajeros ha sido asesinado. El barco está en alta mar, nadie puede bajar y el asesino sigue a bordo.",
+      "Cada invitado tendrá un personaje, secretos que proteger y pistas que descubrir. ¿Serás capaz de desenmascarar al culpable antes de llegar a puerto?"
+    ],
+    "firma": "Con cariño (y algo de sospecha),",
+    "detalles": {
+      "fecha": "13 de diciembre",
+      "hora": "6:00 PM",
+      "lugar": {
+        "nombre": "35 Avenida 13",
+        "direccion": "Maracaibo 4002, Zulia, Venezuela",
+        "mapsUrl": "https://maps.app.goo.gl/y8mfGvdJD21DaJvq9"
+      },
+      "dresscode": {
+        "titulo": "Yacht chic",
+        "descripcion": "Lujo vacacional de hoy, inspirado en The White Lotus y Below Deck: lino, seda, blanco y azul marino, estampados de resort, toques dorados y gafas de sol. Huésped de resort o tripulación impecable: viste según tu personaje.",
+        "pinterestUrl": "https://pin.it/2N7mzP34o"
+      }
+    },
+    "rsvp": {
+      "texto": "Confirma tu embarque",
+      "url": ""
+    }
+  },
+  "personajes": {
+    "titulo": "Pasajeros y tripulación",
+    "intro": "Cada uno de ellos tiene algo que ocultar. Toca un retrato para abrir su expediente.",
+    "tituloHuespedes": "Huéspedes",
+    "tituloStaff": "Staff"
+  },
+  "expediente": {
+    "etiquetaPublica": "Información pública",
+    "etiquetaPrivada": "Confidencial",
+    "instruccionClave": "Este apartado es solo para quien interpreta al personaje. Introduce tu clave.",
+    "placeholderClave": "Clave secreta",
+    "botonDesbloquear": "Abrir expediente",
+    "errorClave": "Clave incorrecta. El capitán ha sido notificado.",
+    "cerrar": "Cerrar expediente",
+    "etiquetaSecreto": "Tu secreto",
+    "etiquetaMotivo": "Tu motivo",
+    "etiquetaCoartada": "Tu coartada",
+    "etiquetaObjetivos": "Tus objetivos"
+  },
+  "pie": {
+    "texto": "Aurora Cruise Line · Travesía del 13 de diciembre"
+  }
+}

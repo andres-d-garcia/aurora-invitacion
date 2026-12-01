@@ -1,0 +1,60 @@
+/* Ornamentos reutilizables: papel, marcos dorados, separadores, sello */
+
+/* Superficie de papel envejecido */
+.paper {
+  position: relative;
+  background-color: var(--color-paper);
+  background-image:
+    var(--texture-paper),
+    radial-gradient(ellipse at center, transparent 55%, color-mix(in srgb, var(--cream-300) 60%, transparent) 100%);
+  color: var(--color-paper-text);
+  box-shadow: var(--shadow-paper);
+}
+
+/* Doble filete dorado interior */
+.gold-frame { position: relative; }
+.gold-frame::before,
+.gold-frame::after {
+  content: '';
+  position: absolute;
+  pointer-events: none;
+  border: var(--border-hair);
+}
+.gold-frame::before { inset: var(--space-2); }
+.gold-frame::after  { inset: calc(var(--space-2) + 4px); opacity: 0.6; }
+
+/* Separador con estrella-compás: <div class="divider"><svg class="compass">…</svg></div> */
+.divider {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin: var(--space-6) auto;
+  max-width: 18rem;
+  color: var(--color-accent);
+}
+.divider::before,
+.divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, currentColor, transparent);
+}
+.paper .divider { color: var(--gold-500); }
+
+.compass { width: 1.75rem; height: 1.75rem; flex: none; }
+.compass--lg { width: 3rem; height: 3rem; }
+
+/* Etiqueta pequeña (ej. "Por confirmar") */
+.tag {
+  justify-self: center;
+  display: inline-block;
+  padding: 0.15em 0.7em;
+  border: 1px dashed currentColor;
+  border-radius: 999px;
+  font-family: var(--font-display);
+  font-size: var(--text-xs);
+  font-style: italic;
+  letter-spacing: 0.06em;
+  color: var(--gold-300);
+}
+.paper .tag { color: var(--wax-500); }

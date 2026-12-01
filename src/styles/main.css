@@ -1,0 +1,9 @@
+/* Punto de entrada de estilos. El orden importa. */
+@import './tokens.css';
+@import './base.css';
+@import './ornaments.css';
+@import './sections/hero.css';
+@import './sections/boarding-pass.css';
+@import './sections/invitation.css';
+@import './sections/characters.css';
+@import './sections/dossier.css';
