@@ -1,0 +1,101 @@
+/* Sección: cuenta regresiva estilo tablero de salidas de puerto */
+
+.countdown {
+  text-align: center;
+  padding-top: 0;
+}
+
+.countdown__board {
+  margin-top: var(--space-5);
+}
+
+.countdown__grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-2);
+  max-width: 34rem;
+  margin-inline: auto;
+}
+@media (min-width: 34rem) {
+  .countdown__grid { gap: var(--space-4); }
+}
+
+.countdown__grid[hidden],
+.countdown__departed[hidden] {
+  display: none;
+}
+
+.countdown__card {
+  display: grid;
+  gap: var(--space-2);
+  justify-items: center;
+}
+
+.countdown__slot {
+  position: relative;
+  width: 100%;
+  padding: var(--space-4) var(--space-2);
+  background: linear-gradient(180deg, var(--navy-900) 0%, var(--navy-800) 49%, var(--navy-950) 50%, var(--navy-800) 100%);
+  border: var(--border-gold);
+  border-radius: var(--radius-md);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+}
+
+.countdown__slot::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 1px;
+  background: color-mix(in srgb, var(--navy-950) 80%, var(--gold-400) 20%);
+  pointer-events: none;
+}
+
+.countdown__value {
+  display: inline-block;
+  min-width: 2ch;
+  font-family: var(--font-display);
+  font-size: clamp(1.9rem, 1.3rem + 3vw, 3.2rem);
+  font-weight: 600;
+  line-height: 1;
+  color: var(--gold-300);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
+}
+
+.countdown__value.is-ticking {
+  animation: countdown-tick 280ms var(--ease-out);
+}
+
+@keyframes countdown-tick {
+  0% { opacity: 0.45; transform: translateY(-4px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .countdown__value.is-ticking { animation: none; }
+}
+
+.countdown__label {
+  font-family: var(--font-display);
+  font-size: var(--text-xs);
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.countdown__departed {
+  margin: var(--space-4) auto 0;
+  padding: var(--space-5) var(--space-6);
+  max-width: 28rem;
+  border: var(--border-gold);
+  border-radius: var(--radius-md);
+  background: var(--navy-900);
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-style: italic;
+  color: var(--gold-300);
+  box-shadow: var(--shadow-glow);
+}

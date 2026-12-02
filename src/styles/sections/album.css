@@ -1,0 +1,34 @@
+/* Sección: álbum de la noche (bitácora del Aurora) */
+
+.album {
+  padding-top: var(--space-4);
+}
+
+.album-card {
+  max-width: 34rem;
+  margin-inline: auto;
+  padding: var(--space-7) var(--space-5);
+  border-radius: var(--radius-sm);
+  text-align: center;
+}
+
+@media (min-width: 48rem) {
+  .album-card {
+    padding: var(--space-8) var(--space-7);
+  }
+}
+
+.album-card__eyebrow {
+  color: var(--gold-600);
+}
+
+.album-card__title {
+  font-size: var(--text-2xl);
+  color: var(--navy-800);
+}
+
+.album-card__text {
+  max-width: 26rem;
+  margin: 0 auto var(--space-5);
+  color: var(--ink-700);
+}

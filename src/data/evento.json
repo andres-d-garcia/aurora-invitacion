@@ -83,5 +83,33 @@
   },
   "pie": {
     "texto": "Aurora Cruise Line · Travesía del 13 de diciembre"
+  },
+  "cuentaRegresiva": {
+    "titulo": "El Aurora zarpa en",
+    "fechaObjetivo": "2026-12-13T18:00:00-04:00",
+    "mensajeZarpado": "El Aurora ha zarpado",
+    "etiquetas": {
+      "dias": "Días",
+      "horas": "Horas",
+      "minutos": "Minutos",
+      "segundos": "Segundos"
+    }
+  },
+  "reglas": {
+    "titulo": "Reglas a bordo",
+    "items": [
+      "Estás en la piel de tu personaje toda la noche.",
+      "Puedes mentir sobre ti mismo para proteger tu secreto.",
+      "Nunca debes mentir sobre lo que has visto.",
+      "No muestres tu tarjeta a nadie.",
+      "Si eres el asesino, lo sabes. Nadie más lo sabe."
+    ]
+  },
+  "album": {
+    "antetitulo": "Recuerdos de la travesía",
+    "titulo": "Bitácora del Aurora",
+    "texto": "Sube aquí tus fotos y videos de la noche.",
+    "boton": "Subir a la bitácora",
+    "url": "https://drive.google.com/drive/folders/1xeSHkOzWNNLWkEeWjutiyz8O0GneXR2O"
   }
 }

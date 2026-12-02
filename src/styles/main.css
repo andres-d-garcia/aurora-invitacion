@@ -5,5 +5,8 @@
 @import './sections/hero.css';
 @import './sections/boarding-pass.css';
 @import './sections/invitation.css';
+@import './sections/countdown.css';
 @import './sections/characters.css';
+@import './sections/rules.css';
+@import './sections/album.css';
 @import './sections/dossier.css';
